@@ -16,7 +16,7 @@ He realizado el grado superior de **Agencia de viajes y gestión de eventos** y 
 * Perfumería: 2018- Actualidad (Málaga)
 * Housekeeping: Julio 2021 - Noviembre 2021 (Iceland)
 
-## Habilidades
+## Habilidades:
 
 | Habilidades técnicas | Habilidades blandas|
 |------------|------------|
@@ -27,15 +27,15 @@ He realizado el grado superior de **Agencia de viajes y gestión de eventos** y 
 | Edición básica de imágenes  | Adaptabilidad al cambio  |
 | Google Workspace  | Empatía y escucha activa   |
 
-## Otros datos de interés
+## Otros datos de interés:
 
 *Vehículo propio*
 *Carnet de conducir tipo B*
 *Inglés nivel bajo-medio*
 
-## Imagen
+## Imagen:
 
 [Programación](https://codelearn.es/wp-content/uploads/sites/4/2021/02/woman_programmer.png)
 
-## Enlace
+## Enlace:
 [5 mujeres programadoras que debes conocer](https://codelearn.es/blog/5-mujeres-programadoras-que-debes-conocer/)
